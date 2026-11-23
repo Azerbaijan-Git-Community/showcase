@@ -15,8 +15,8 @@ importers:
         specifier: 24.19.2
         version: 24.19.2
       greenly:
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.4.0
+        version: 1.4.0
       js-yaml:
         specifier: 5.5.0
         version: 5.5.0
@@ -280,8 +280,8 @@ packages:
   argparse@3.0.4:
     resolution: {integrity: sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA==}
 
-  greenly@1.2.0:
-    resolution: {integrity: sha512-Rq1SD8gv+xLFXv+an1DTU8oNuyURz+APscnsySZWPlOr1pSn1WTd/0y36sv5cFceN+uVzB1el/XrNp1FD7WbbA==}
+  greenly@1.4.0:
+    resolution: {integrity: sha512-iQsbYV6+u4J43NayCMEN7edFZZshcXleKB8IMGdVr7xqZeKzUJdd+77CnpEVYBHGuDYfD+QxsaC2pxfGn9bRsg==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
@@ -448,7 +448,7 @@ snapshots:
 
   argparse@3.0.4: {}
 
-  greenly@1.2.0:
+  greenly@1.4.0:
     dependencies:
       jiti: 2.7.0
 
