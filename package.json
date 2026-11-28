@@ -11,10 +11,10 @@
   },
   "devDependencies": {
     "@types/js-yaml": "4.0.9",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "greenly": "1.4.0",
     "js-yaml": "5.5.0",
-    "oxfmt": "0.79.0",
+    "oxfmt": "0.80.0",
     "typescript": "7.0.2"
   },
   "engines": {
