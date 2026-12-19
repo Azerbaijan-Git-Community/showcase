@@ -15,7 +15,7 @@
     "greenly": "1.6.0",
     "js-yaml": "5.6.0",
     "oxfmt": "0.83.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": ">=24",
