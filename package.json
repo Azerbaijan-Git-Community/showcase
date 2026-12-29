@@ -13,8 +13,8 @@
     "@types/js-yaml": "4.0.9",
     "@types/node": "24.19.5",
     "greenly": "1.6.0",
-    "js-yaml": "5.6.1",
-    "oxfmt": "0.84.0",
+    "js-yaml": "5.6.2",
+    "oxfmt": "0.85.0",
     "typescript": "7.1.2"
   },
   "devEngines": {
